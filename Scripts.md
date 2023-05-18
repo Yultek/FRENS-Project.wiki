@@ -1,0 +1,1 @@
+Here is a breakdown of all the scripts used in the project to help debug, test, and set destinations to NavMeshAgents
